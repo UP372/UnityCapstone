@@ -1,0 +1,4 @@
+repository "Slice of Life/Slice of Life Capstone@1376033704700@cloud"
+  path "/"
+    br "/main"
+    co "/main"
