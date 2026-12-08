@@ -1,0 +1,28 @@
+[
+  {
+    "MountId": "56e62dd7-241f-41e9-8c6b-dd4ca4513e62",
+    "AncestorCsetIds": [
+      2
+    ],
+    "SourceCsetId": 3,
+    "DestinationCsetId": 2,
+    "FileConflicts": [
+      {
+        "Path": "/ProjectSettings/EditorBuildSettings.asset",
+        "ItemId": 177,
+        "ParentItemId": 158,
+        "BaseRevId": 128,
+        "SourceRevId": 251,
+        "DestinationRevId": 128
+      },
+      {
+        "Path": "/ProjectSettings/TagManager.asset",
+        "ItemId": 193,
+        "ParentItemId": 158,
+        "BaseRevId": 144,
+        "SourceRevId": 252,
+        "DestinationRevId": 144
+      }
+    ]
+  }
+]
