@@ -44,11 +44,11 @@ TagManager:
   - name: Ground
     uniqueID: 1234894223
     locked: 0
-  - name: WalkInFront
-    uniqueID: 3727079903
-    locked: 0
   - name: Collide
     uniqueID: 3909241127
+    locked: 0
+  - name: WalkInFront
+    uniqueID: 3727079903
     locked: 0
   - name: Player
     uniqueID: 2688206403
