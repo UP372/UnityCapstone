@@ -12,19 +12,19 @@ EditorBuildSettings:
     path: Assets/Scenes/CharacterSelection.unity
     guid: d69ab2e24abc9924094bbe4d1e5a6844
   - enabled: 1
-    path: Assets/Scenes/SamuelScene.unity
+    path: Assets/Scenes/CharacterScenes/SamuelScene.unity
     guid: c5b60942d997a38458a7676d9dad339a
   - enabled: 1
-    path: Assets/Scenes/EthanScene.unity
+    path: Assets/Scenes/CharacterScenes/EthanScene.unity
     guid: ef07f97858cd16f4fa1c329a55958686
   - enabled: 1
-    path: Assets/Scenes/YolandaScene.unity
+    path: Assets/Scenes/CharacterScenes/YolandaScene.unity
     guid: 5344f5f1676cdcc418be988c24d7a5eb
   - enabled: 1
-    path: Assets/Scenes/BeverlyScene.unity
+    path: Assets/Scenes/CharacterScenes/BeverlyScene.unity
     guid: 8b1acd09a85570e4b9d02557f6c8f988
   - enabled: 1
-    path: Assets/Scenes/Locations/SchoolStage.unity
+    path: Assets/Scenes/SchoolStage.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
