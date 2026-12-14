@@ -50,6 +50,9 @@ TagManager:
   - name: WalkInFront
     uniqueID: 3727079903
     locked: 0
+  - name: Doors
+    uniqueID: 3461079861
+    locked: 0
   - name: Player
     uniqueID: 2688206403
     locked: 0
